@@ -1,0 +1,6 @@
+venv/
+data/*.csv
+data/*.csv.gz
+.ipynb_checkpoints/
+.DS_Store
+.env

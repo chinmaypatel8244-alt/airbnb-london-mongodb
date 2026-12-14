@@ -1,0 +1,6 @@
+pymongo[srv]
+certifi
+pandas
+numpy
+matplotlib
+jupyter
